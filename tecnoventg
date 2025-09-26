@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Techno Eco | Robots</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', sans-serif;
+            background-color: #0d0d1a;
+            color: #fff;
+        }
+
+        header {
+            background-image: url('https://images.unsplash.com/photo-1476610182048-b716b8518aae?fit=crop&w=1600&h=500');
+            background-size: cover;
+            background-position: center;
+            height: 250px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-bottom: 5px solid #ffcc00;
+            text-shadow: 2px 2px 5px #000;
+        }
+
+        header h1 {
+            font-size: 3rem;
+            color: white;
+        }
+
+        nav {
+            display: flex;
+            justify-content: center;
+            background-color: #101020;
+            padding: 1rem;
+            border-bottom: 3px solid #ffcc00;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 20px;
+            padding: 10px 15px;
+            border: 2px solid transparent;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            border: 2px solid #ffcc00;
+            border-radius: 5px;
+            background-color: #1a1a40;
+        }
+
+        .whatsapp {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background-color: #25d366;
+            color: white;
+            padding: 10px 15px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: bold;
+            box-shadow: 0 0 10px #000;
+        }
+
+        main {
+            padding: 2rem;
+        }
+
+        .robot {
+            background-color: #1a1a2e;
+            border: 2px solid #ffcc00;
+            border-radius: 10px;
+            padding: 1.5rem;
+            margin-bottom: 2rem;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1.5rem;
+            align-items: center;
+        }
+
+        .robot img {
+            width: 300px;
+            max-width: 100%;
+            border-radius: 10px;
+            border: 2px solid #ffcc00;
+        }
+
+        .robot-info {
+            flex: 1;
+        }
+
+        .robot-info h2 {
+            color: #00bfff;
+            margin-top: 0;
+        }
+
+        footer {
+            background-color: #101020;
+            color: #aaa;
+            text-align: center;
+            padding: 1rem;
+            border-top: 3px solid #ffcc00;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Robots Techno Eco</h1>
+    </header>
+
+    <nav>
+        <a href="index.html">Inicio</a>
+        <a href="robots.html">Robots</a>
+        <a href="parlantes.html">Parlantes</a>
+        <a href="servicios.html">Servicios</a>
+        <a href="juegos.html">Juegos</a>
+    </nav>
+
+    <a class="whatsapp" href="https://wa.me/1234567890" target="_blank">WhatsApp</a>
+
+    <main>
+        <section class="robot">
+            <img src="https://images.unsplash.com/photo-1605810230434-7631cf1135d3?fit=crop&w=600&h=400" alt="Robot explorador">
+            <div class="robot-info">
+                <h2>NeoBot Z3</h2>
+                <p>Robot multipropósito diseñado para exploraciones en entornos hostiles. Equipado con visión térmica, navegación autónoma y propulsión magnética.</p>
+            </div>
+        </section>
+
+        <section class="robot">
+            <img src="https://images.unsplash.com/photo-1611926653458-7f3d8e25dc4f?fit=crop&w=600&h=400" alt="Robot asistente doméstico">
+            <div class="robot-info">
+                <h2>Domus-21</h2>
+                <p>Tu asistente personal para el hogar del futuro. Controla luces, temperatura, seguridad y más con inteligencia artificial y conexión IoT.</p>
+            </div>
+        </section>
+
+        <section class="robot">
+            <img src="https://images.unsplash.com/photo-1620799140404-9f10d97d8d56?fit=crop&w=600&h=400" alt="Robot industrial futurista">
+            <div class="robot-info">
+                <h2>IndustriTech X</h2>
+                <p>Potente robot industrial con brazos articulados de precisión láser, ideal para ensamblaje aeroespacial y minería planetaria.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Techno Eco. Tecnología con visión del futuro.</p>
+    </footer>
+
+</body>
+</html>
